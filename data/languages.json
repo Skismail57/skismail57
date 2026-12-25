@@ -3,30 +3,30 @@
  "generated": "2026-12-25",
  "source": "GitHub REST API",
  "repos_scanned": 12,
- "total_bytes": 130778208,
+ "total_bytes": 130595998,
  "languages": {
   "Python": {
-   "bytes": 97305018,
+   "bytes": 97041933,
    "repos": 9,
-   "percent": 74.4
+   "percent": 74.31
   },
   "HTML": {
-   "bytes": 2563595,
-   "repos": 9,
-   "percent": 1.96
+   "bytes": 2539543,
+   "repos": 8,
+   "percent": 1.94
   },
   "JavaScript": {
-   "bytes": 24437643,
+   "bytes": 24352268,
    "repos": 8,
-   "percent": 18.69
+   "percent": 18.65
   },
   "CSS": {
-   "bytes": 2816269,
+   "bytes": 2809556,
    "repos": 8,
    "percent": 2.15
   },
   "Dockerfile": {
-   "bytes": 6011,
+   "bytes": 5925,
    "repos": 5,
    "percent": 0.0
   },
@@ -43,7 +43,7 @@
   "C": {
    "bytes": 947962,
    "repos": 2,
-   "percent": 0.72
+   "percent": 0.73
   },
   "PowerShell": {
    "bytes": 53204,
@@ -51,8 +51,8 @@
    "percent": 0.04
   },
   "Batchfile": {
-   "bytes": 7365,
-   "repos": 3,
+   "bytes": 7050,
+   "repos": 2,
    "percent": 0.01
   },
   "Go Template": {
@@ -66,9 +66,9 @@
    "percent": 0.0
   },
   "PLpgSQL": {
-   "bytes": 34553,
-   "repos": 2,
-   "percent": 0.03
+   "bytes": 27469,
+   "repos": 1,
+   "percent": 0.02
   },
   "Cython": {
    "bytes": 1141590,
@@ -96,8 +96,8 @@
    "percent": 0.01
   },
   "Shell": {
-   "bytes": 16855,
-   "repos": 2,
+   "bytes": 10651,
+   "repos": 1,
    "percent": 0.01
   },
   "Roff": {
@@ -121,9 +121,9 @@
    "percent": 0.67
   },
   "TypeScript": {
-   "bytes": 161521,
-   "repos": 1,
-   "percent": 0.12
+   "bytes": 372225,
+   "repos": 2,
+   "percent": 0.29
   }
  }
 }
