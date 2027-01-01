@@ -3,12 +3,12 @@
  "generated": "2027-01-01",
  "source": "GitHub REST API",
  "repos_scanned": 12,
- "total_bytes": 130602934,
+ "total_bytes": 130847128,
  "languages": {
   "Python": {
    "bytes": 97041933,
    "repos": 9,
-   "percent": 74.3
+   "percent": 74.16
   },
   "HTML": {
    "bytes": 2539903,
@@ -16,14 +16,14 @@
    "percent": 1.94
   },
   "JavaScript": {
-   "bytes": 24353043,
+   "bytes": 24517869,
    "repos": 8,
-   "percent": 18.65
+   "percent": 18.74
   },
   "CSS": {
-   "bytes": 2815357,
+   "bytes": 2815293,
    "repos": 8,
-   "percent": 2.16
+   "percent": 2.15
   },
   "Dockerfile": {
    "bytes": 5925,
@@ -43,7 +43,7 @@
   "C": {
    "bytes": 947962,
    "repos": 2,
-   "percent": 0.73
+   "percent": 0.72
   },
   "PowerShell": {
    "bytes": 53204,
@@ -121,9 +121,9 @@
    "percent": 0.67
   },
   "TypeScript": {
-   "bytes": 372225,
-   "repos": 2,
-   "percent": 0.29
+   "bytes": 451657,
+   "repos": 3,
+   "percent": 0.35
   }
  }
 }
