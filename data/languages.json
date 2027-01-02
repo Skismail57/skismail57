@@ -3,12 +3,12 @@
  "generated": "2027-01-02",
  "source": "GitHub REST API",
  "repos_scanned": 12,
- "total_bytes": 130847128,
+ "total_bytes": 130866988,
  "languages": {
   "Python": {
    "bytes": 97041933,
    "repos": 9,
-   "percent": 74.16
+   "percent": 74.15
   },
   "HTML": {
    "bytes": 2539903,
@@ -16,9 +16,9 @@
    "percent": 1.94
   },
   "JavaScript": {
-   "bytes": 24517869,
+   "bytes": 24415529,
    "repos": 8,
-   "percent": 18.74
+   "percent": 18.66
   },
   "CSS": {
    "bytes": 2815293,
@@ -121,9 +121,9 @@
    "percent": 0.67
   },
   "TypeScript": {
-   "bytes": 451657,
+   "bytes": 573857,
    "repos": 3,
-   "percent": 0.35
+   "percent": 0.44
   }
  }
 }
